@@ -1,0 +1,8 @@
+﻿namespace Domain.DTOs.ProductDTOs;
+
+public class GetProductWithCategoryDto
+{
+    public int Id { get; set; }
+    public string? Name { get; set; }
+    public decimal Price { get; set; }
+}

@@ -1,0 +1,915 @@
+2026-03-27 05:34:37.621 +03:00 [INF] Now listening on: http://localhost:5120
+2026-03-27 05:34:37.724 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 05:34:37.733 +03:00 [INF] Hosting environment: Development
+2026-03-27 05:34:37.735 +03:00 [INF] Content root path: C:\Users\user\Desktop\exam6_dotnet\WebApi
+2026-03-27 05:34:39.982 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/ - null null
+2026-03-27 05:34:40.158 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-03-27 05:34:40.195 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/ - 404 0 null 219.4032ms
+2026-03-27 05:34:40.697 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5120/, Response status code: 404
+2026-03-27 05:34:45.549 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger - null null
+2026-03-27 05:34:45.624 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger - 301 0 null 75.991ms
+2026-03-27 05:34:45.630 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/index.html - null null
+2026-03-27 05:34:45.752 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/index.html - 200 null text/html;charset=utf-8 122.0314ms
+2026-03-27 05:34:45.781 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/swagger-ui.css - null null
+2026-03-27 05:34:45.791 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/index.css - null null
+2026-03-27 05:34:45.793 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/swagger-ui-bundle.js - null null
+2026-03-27 05:34:45.793 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-27 05:34:45.795 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/index.js - null null
+2026-03-27 05:34:45.819 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/index.css - 200 152 text/css 28.0992ms
+2026-03-27 05:34:45.819 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/swagger-ui.css - 200 23647 text/css 38.6269ms
+2026-03-27 05:34:45.867 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/index.js - 200 null application/javascript;charset=utf-8 71.9057ms
+2026-03-27 05:34:45.895 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/swagger-ui-standalone-preset.js - 200 77352 text/javascript 101.8144ms
+2026-03-27 05:34:45.915 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/swagger-ui-bundle.js - 200 424767 text/javascript 121.1425ms
+2026-03-27 05:34:46.330 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - null null
+2026-03-27 05:34:46.391 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/favicon-32x32.png - null null
+2026-03-27 05:34:46.403 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/favicon-32x32.png - 200 628 image/png 11.8326ms
+2026-03-27 05:34:46.629 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 298.1386ms
+2026-03-27 05:34:55.225 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/Categories - null null
+2026-03-27 05:34:55.247 +03:00 [INF] Executing endpoint 'WebApi.Controllers.CategoriesController.GetAll (WebApi)'
+2026-03-27 05:34:55.324 +03:00 [INF] Route matched with {action = "GetAll", controller = "Categories"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller WebApi.Controllers.CategoriesController (WebApi).
+2026-03-27 05:34:59.575 +03:00 [ERR] An error occurred using the connection to database '' on server ''.
+2026-03-27 05:34:59.643 +03:00 [ERR] An exception occurred while iterating over the results of a query for context type 'Infrastructure.Context.AppDbContext'.
+System.InvalidOperationException: The ConnectionString property has not been initialized.
+   at Npgsql.ThrowHelper.ThrowInvalidOperationException(String message)
+   at Npgsql.NpgsqlConnection.Open(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.OpenAsync(CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnectionAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.InvalidOperationException: The ConnectionString property has not been initialized.
+   at Npgsql.ThrowHelper.ThrowInvalidOperationException(String message)
+   at Npgsql.NpgsqlConnection.Open(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.OpenAsync(CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnectionAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2026-03-27 05:34:59.668 +03:00 [ERR] Error occurred while getting all categories
+System.InvalidOperationException: The ConnectionString property has not been initialized.
+   at Npgsql.ThrowHelper.ThrowInvalidOperationException(String message)
+   at Npgsql.NpgsqlConnection.Open(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.OpenAsync(CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnectionAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Infrastructure.Service.CategoryService.GetAllAsync() in C:\Users\user\Desktop\exam6_dotnet\Infrastructure\Service\CategoryService.cs:line 18
+2026-03-27 05:34:59.723 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Collections.Generic.List`1[[Domain.DTOs.CategoryDTOs.GetCategoryDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 05:34:59.766 +03:00 [INF] Executed action WebApi.Controllers.CategoriesController.GetAll (WebApi) in 4419.3626ms
+2026-03-27 05:34:59.769 +03:00 [INF] Executed endpoint 'WebApi.Controllers.CategoriesController.GetAll (WebApi)'
+2026-03-27 05:34:59.800 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/Categories - 200 null application/json; charset=utf-8 4574.6749ms
+2026-03-27 05:35:26.844 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5120/api/Categories - application/json 25
+2026-03-27 05:35:26.850 +03:00 [INF] Executing endpoint 'WebApi.Controllers.CategoriesController.Create (WebApi)'
+2026-03-27 05:35:26.881 +03:00 [INF] Route matched with {action = "Create", controller = "Categories"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(Domain.DTOs.CategoryDTOs.AddCategoryDto) on controller WebApi.Controllers.CategoriesController (WebApi).
+2026-03-27 05:35:27.099 +03:00 [ERR] An error occurred using the connection to database '' on server ''.
+2026-03-27 05:35:27.106 +03:00 [ERR] An exception occurred while iterating over the results of a query for context type 'Infrastructure.Context.AppDbContext'.
+System.InvalidOperationException: The ConnectionString property has not been initialized.
+   at Npgsql.ThrowHelper.ThrowInvalidOperationException(String message)
+   at Npgsql.NpgsqlConnection.Open(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.OpenAsync(CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnectionAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.InvalidOperationException: The ConnectionString property has not been initialized.
+   at Npgsql.ThrowHelper.ThrowInvalidOperationException(String message)
+   at Npgsql.NpgsqlConnection.Open(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.OpenAsync(CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnectionAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2026-03-27 05:35:27.120 +03:00 [ERR] Error occurred while creating category Computers
+System.InvalidOperationException: The ConnectionString property has not been initialized.
+   at Npgsql.ThrowHelper.ThrowInvalidOperationException(String message)
+   at Npgsql.NpgsqlConnection.Open(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.OpenAsync(CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnectionAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Infrastructure.Service.CategoryService.CreateAsync(AddCategoryDto category) in C:\Users\user\Desktop\exam6_dotnet\Infrastructure\Service\CategoryService.cs:line 69
+2026-03-27 05:35:27.136 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Domain.Common.Response`1[[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 05:35:27.146 +03:00 [INF] Executed action WebApi.Controllers.CategoriesController.Create (WebApi) in 258.7279ms
+2026-03-27 05:35:27.151 +03:00 [INF] Executed endpoint 'WebApi.Controllers.CategoriesController.Create (WebApi)'
+2026-03-27 05:35:27.156 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5120/api/Categories - 400 null application/json; charset=utf-8 312.0605ms
+2026-03-27 05:38:28.408 +03:00 [INF] Application is shutting down...
+2026-03-27 05:42:50.562 +03:00 [ERR] An error occurred using the connection to database '' on server ''.
+2026-03-27 05:43:27.768 +03:00 [ERR] An error occurred using the connection to database 'exam_db6' on server 'tcp://localhost:5432'.
+2026-03-27 05:43:27.833 +03:00 [INF] No migrations were found in assembly 'Infrastructure'. A migration needs to be added before the database can be updated.
+2026-03-27 05:43:29.601 +03:00 [INF] Executed DbCommand (1,440ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE DATABASE exam_db6;
+2026-03-27 05:43:30.057 +03:00 [INF] Executed DbCommand (77ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2026-03-27 05:43:30.072 +03:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2026-03-27 05:43:30.078 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2026-03-27 05:43:30.091 +03:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-03-27 05:43:30.117 +03:00 [INF] No migrations were applied. The database is already up to date.
+2026-03-27 05:43:48.860 +03:00 [INF] Executed DbCommand (19ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-03-27 05:43:48.966 +03:00 [INF] No migrations were found in assembly 'Infrastructure'. A migration needs to be added before the database can be updated.
+2026-03-27 05:43:49.284 +03:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2026-03-27 05:43:49.303 +03:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2026-03-27 05:43:49.307 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2026-03-27 05:43:49.315 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-03-27 05:43:49.326 +03:00 [INF] No migrations were applied. The database is already up to date.
+2026-03-27 05:44:15.783 +03:00 [INF] Now listening on: http://localhost:5120
+2026-03-27 05:44:15.851 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 05:44:15.854 +03:00 [INF] Hosting environment: Development
+2026-03-27 05:44:15.856 +03:00 [INF] Content root path: C:\Users\user\Desktop\exam6_dotnet\WebApi
+2026-03-27 05:44:20.840 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/index.html - null null
+2026-03-27 05:44:21.035 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/index.html - 200 null text/html;charset=utf-8 196.4869ms
+2026-03-27 05:44:21.543 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - null null
+2026-03-27 05:44:21.812 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 269.6468ms
+2026-03-27 05:44:41.416 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5120/api/category - application/json 25
+2026-03-27 05:44:41.433 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-03-27 05:44:41.440 +03:00 [INF] Executing endpoint 'WebApi.Controllers.CategoriesController.Create (WebApi)'
+2026-03-27 05:44:41.492 +03:00 [INF] Route matched with {action = "Create", controller = "Categories"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(Domain.DTOs.CategoryDTOs.AddCategoryDto) on controller WebApi.Controllers.CategoriesController (WebApi).
+2026-03-27 05:44:44.873 +03:00 [ERR] Failed executing DbCommand (196ms) [Parameters=[@__category_Name_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Categories" AS c
+    WHERE c."Name" = @__category_Name_0)
+2026-03-27 05:44:45.002 +03:00 [ERR] An exception occurred while iterating over the results of a query for context type 'Infrastructure.Context.AppDbContext'.
+Npgsql.PostgresException (0x80004005): 42P01: relation "Categories" does not exist
+
+POSITION: 41
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "Categories" does not exist
+    Position: 41
+    File: parse_relation.c
+    Line: 1469
+    Routine: parserOpenTable
+Npgsql.PostgresException (0x80004005): 42P01: relation "Categories" does not exist
+
+POSITION: 41
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "Categories" does not exist
+    Position: 41
+    File: parse_relation.c
+    Line: 1469
+    Routine: parserOpenTable
+2026-03-27 05:44:45.044 +03:00 [ERR] Error occurred while creating category Computers
+Npgsql.PostgresException (0x80004005): 42P01: relation "Categories" does not exist
+
+POSITION: 41
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Infrastructure.Service.CategoryService.CreateAsync(AddCategoryDto category) in C:\Users\user\Desktop\exam6_dotnet\Infrastructure\Service\CategoryService.cs:line 69
+  Exception data:
+    Severity: ERROR
+    SqlState: 42P01
+    MessageText: relation "Categories" does not exist
+    Position: 41
+    File: parse_relation.c
+    Line: 1469
+    Routine: parserOpenTable
+2026-03-27 05:44:45.130 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Domain.Common.Response`1[[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 05:44:45.164 +03:00 [INF] Executed action WebApi.Controllers.CategoriesController.Create (WebApi) in 3654.1853ms
+2026-03-27 05:44:45.172 +03:00 [INF] Executed endpoint 'WebApi.Controllers.CategoriesController.Create (WebApi)'
+2026-03-27 05:44:45.216 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5120/api/category - 400 null application/json; charset=utf-8 3799.4662ms
+2026-03-27 05:48:49.206 +03:00 [INF] Application is shutting down...
+2026-03-27 05:50:11.914 +03:00 [INF] Executed DbCommand (24ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-03-27 05:50:12.346 +03:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" character varying(150) NOT NULL,
+    "ProductVersion" character varying(32) NOT NULL,
+    CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+);
+2026-03-27 05:50:12.359 +03:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2026-03-27 05:50:12.363 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+2026-03-27 05:50:12.368 +03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2026-03-27 05:50:12.380 +03:00 [INF] Applying migration '20260327024911_InitialPostgres'.
+2026-03-27 05:50:12.554 +03:00 [INF] Executed DbCommand (137ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Categories" (
+    "Id" integer GENERATED BY DEFAULT AS IDENTITY,
+    "Name" text NOT NULL,
+    CONSTRAINT "PK_Categories" PRIMARY KEY ("Id")
+);
+2026-03-27 05:50:12.594 +03:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Suppliers" (
+    "Id" integer GENERATED BY DEFAULT AS IDENTITY,
+    "Name" character varying(100) NOT NULL,
+    "Phone" character varying(20) NOT NULL,
+    CONSTRAINT "PK_Suppliers" PRIMARY KEY ("Id")
+);
+2026-03-27 05:50:12.624 +03:00 [INF] Executed DbCommand (23ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Products" (
+    "Id" integer GENERATED BY DEFAULT AS IDENTITY,
+    "Name" character varying(50) NOT NULL,
+    "Price" numeric NOT NULL,
+    "QuantityInStock" integer NOT NULL,
+    "CategoryId" integer NOT NULL,
+    "SupplierId" integer NOT NULL,
+    CONSTRAINT "PK_Products" PRIMARY KEY ("Id"),
+    CONSTRAINT "FK_Products_Categories_CategoryId" FOREIGN KEY ("CategoryId") REFERENCES "Categories" ("Id") ON DELETE CASCADE,
+    CONSTRAINT "FK_Products_Suppliers_SupplierId" FOREIGN KEY ("SupplierId") REFERENCES "Suppliers" ("Id") ON DELETE CASCADE
+);
+2026-03-27 05:50:12.638 +03:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Sales" (
+    "Id" integer GENERATED BY DEFAULT AS IDENTITY,
+    "ProductId" integer NOT NULL,
+    "QuantitySold" integer NOT NULL,
+    "SaleDate" timestamp with time zone NOT NULL,
+    CONSTRAINT "PK_Sales" PRIMARY KEY ("Id"),
+    CONSTRAINT "FK_Sales_Products_ProductId" FOREIGN KEY ("ProductId") REFERENCES "Products" ("Id") ON DELETE CASCADE
+);
+2026-03-27 05:50:12.654 +03:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "StockAdjustments" (
+    "Id" integer GENERATED BY DEFAULT AS IDENTITY,
+    "ProductId" integer NOT NULL,
+    "AdjustmentAmount" integer NOT NULL,
+    "Reason" text NOT NULL,
+    "AdjustmentDate" timestamp with time zone NOT NULL,
+    CONSTRAINT "PK_StockAdjustments" PRIMARY KEY ("Id"),
+    CONSTRAINT "FK_StockAdjustments_Products_ProductId" FOREIGN KEY ("ProductId") REFERENCES "Products" ("Id") ON DELETE CASCADE
+);
+2026-03-27 05:50:12.663 +03:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Products_CategoryId" ON "Products" ("CategoryId");
+2026-03-27 05:50:12.672 +03:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Products_SupplierId" ON "Products" ("SupplierId");
+2026-03-27 05:50:12.680 +03:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_Sales_ProductId" ON "Sales" ("ProductId");
+2026-03-27 05:50:12.688 +03:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_StockAdjustments_ProductId" ON "StockAdjustments" ("ProductId");
+2026-03-27 05:50:12.696 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20260327024911_InitialPostgres', '9.0.14');
+2026-03-27 05:51:25.692 +03:00 [INF] Now listening on: http://localhost:5120
+2026-03-27 05:51:25.759 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 05:51:25.762 +03:00 [INF] Hosting environment: Development
+2026-03-27 05:51:25.765 +03:00 [INF] Content root path: C:\Users\user\Desktop\exam6_dotnet\WebApi
+2026-03-27 05:51:30.958 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/index.html - null null
+2026-03-27 05:51:31.109 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/index.html - 200 null text/html;charset=utf-8 152.9316ms
+2026-03-27 05:51:31.267 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - null null
+2026-03-27 05:51:31.615 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 348.0431ms
+2026-03-27 05:51:50.715 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5120/api/category - application/json 25
+2026-03-27 05:51:50.728 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-03-27 05:51:50.735 +03:00 [INF] Executing endpoint 'WebApi.Controllers.CategoriesController.Create (WebApi)'
+2026-03-27 05:51:50.783 +03:00 [INF] Route matched with {action = "Create", controller = "Categories"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(Domain.DTOs.CategoryDTOs.AddCategoryDto) on controller WebApi.Controllers.CategoriesController (WebApi).
+2026-03-27 05:51:53.882 +03:00 [INF] Executed DbCommand (131ms) [Parameters=[@__category_Name_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Categories" AS c
+    WHERE c."Name" = @__category_Name_0)
+2026-03-27 05:51:54.437 +03:00 [INF] Executed DbCommand (9ms) [Parameters=[@p0='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Categories" ("Name")
+VALUES (@p0)
+RETURNING "Id";
+2026-03-27 05:51:54.507 +03:00 [INF] Category Computers created with id 1
+2026-03-27 05:51:54.527 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 05:51:54.551 +03:00 [INF] Executed action WebApi.Controllers.CategoriesController.Create (WebApi) in 3752.5269ms
+2026-03-27 05:51:54.557 +03:00 [INF] Executed endpoint 'WebApi.Controllers.CategoriesController.Create (WebApi)'
+2026-03-27 05:51:54.584 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5120/api/category - 200 null application/json; charset=utf-8 3868.8263ms
+2026-03-27 05:52:09.812 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/category - null null
+2026-03-27 05:52:09.818 +03:00 [INF] Executing endpoint 'WebApi.Controllers.CategoriesController.GetAll (WebApi)'
+2026-03-27 05:52:09.827 +03:00 [INF] Route matched with {action = "GetAll", controller = "Categories"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller WebApi.Controllers.CategoriesController (WebApi).
+2026-03-27 05:52:09.936 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id" AS "CategoryId", c."Name" AS "CategoryName"
+FROM "Categories" AS c
+2026-03-27 05:52:09.951 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Collections.Generic.List`1[[Domain.DTOs.CategoryDTOs.GetCategoryDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 05:52:09.968 +03:00 [INF] Executed action WebApi.Controllers.CategoriesController.GetAll (WebApi) in 135.7036ms
+2026-03-27 05:52:09.971 +03:00 [INF] Executed endpoint 'WebApi.Controllers.CategoriesController.GetAll (WebApi)'
+2026-03-27 05:52:09.974 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/category - 200 null application/json; charset=utf-8 162.6006ms
+2026-03-27 05:52:28.889 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/category/1 - null null
+2026-03-27 05:52:28.895 +03:00 [INF] Executing endpoint 'WebApi.Controllers.CategoriesController.GetById (WebApi)'
+2026-03-27 05:52:28.911 +03:00 [INF] Route matched with {action = "GetById", controller = "Categories"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(Int32) on controller WebApi.Controllers.CategoriesController (WebApi).
+2026-03-27 05:52:29.093 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id" AS "CategoryId", c."Name" AS "CategoryName"
+FROM "Categories" AS c
+WHERE c."Id" = @__id_0
+LIMIT 1
+2026-03-27 05:52:29.102 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[Domain.DTOs.CategoryDTOs.GetCategoryDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-27 05:52:29.108 +03:00 [INF] Executed action WebApi.Controllers.CategoriesController.GetById (WebApi) in 190.6353ms
+2026-03-27 05:52:29.113 +03:00 [INF] Executed endpoint 'WebApi.Controllers.CategoriesController.GetById (WebApi)'
+2026-03-27 05:52:29.116 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/category/1 - 200 null application/json; charset=utf-8 227.5713ms
+2026-03-27 05:52:47.308 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/category/with-products - null null
+2026-03-27 05:52:47.313 +03:00 [INF] Executing endpoint 'WebApi.Controllers.CategoriesController.GetAllWithProducts (WebApi)'
+2026-03-27 05:52:47.325 +03:00 [INF] Route matched with {action = "GetAllWithProducts", controller = "Categories"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllWithProducts() on controller WebApi.Controllers.CategoriesController (WebApi).
+2026-03-27 05:52:47.533 +03:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."Name", p."Id", p."Name", p."Price"
+FROM "Categories" AS c
+LEFT JOIN "Products" AS p ON c."Id" = p."CategoryId"
+ORDER BY c."Id"
+2026-03-27 05:52:47.546 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Collections.Generic.List`1[[Domain.DTOs.CategoryDTOs.GetCategoryWithProductsDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 05:52:47.568 +03:00 [INF] Executed action WebApi.Controllers.CategoriesController.GetAllWithProducts (WebApi) in 238.2381ms
+2026-03-27 05:52:47.573 +03:00 [INF] Executed endpoint 'WebApi.Controllers.CategoriesController.GetAllWithProducts (WebApi)'
+2026-03-27 05:52:47.577 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/category/with-products - 200 null application/json; charset=utf-8 269.6081ms
+2026-03-27 05:53:27.058 +03:00 [INF] Application is shutting down...
+2026-03-27 06:38:37.508 +03:00 [INF] Now listening on: http://localhost:5120
+2026-03-27 06:38:37.574 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 06:38:37.577 +03:00 [INF] Hosting environment: Development
+2026-03-27 06:38:37.579 +03:00 [INF] Content root path: C:\Users\user\Desktop\exam6_dotnet\WebApi
+2026-03-27 06:38:43.331 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/ - null null
+2026-03-27 06:38:43.445 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-03-27 06:38:43.453 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/ - 404 0 null 129.837ms
+2026-03-27 06:38:43.536 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5120/, Response status code: 404
+2026-03-27 06:38:49.402 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - null null
+2026-03-27 06:38:49.690 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 288.802ms
+2026-03-27 06:39:42.636 +03:00 [INF] Application is shutting down...
+2026-03-27 08:44:43.942 +03:00 [INF] Now listening on: http://localhost:5120
+2026-03-27 08:44:44.000 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 08:44:44.003 +03:00 [INF] Hosting environment: Development
+2026-03-27 08:44:44.005 +03:00 [INF] Content root path: C:\Users\user\Desktop\exam6_dotnet\WebApi
+2026-03-27 08:44:54.657 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/ - null null
+2026-03-27 08:44:54.738 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-03-27 08:44:54.746 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/ - 404 0 null 91.89ms
+2026-03-27 08:44:54.790 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5120/, Response status code: 404
+2026-03-27 08:44:59.764 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - null null
+2026-03-27 08:45:00.086 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 323.2866ms
+2026-03-27 08:47:41.009 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5120/api/products - application/json 119
+2026-03-27 08:47:41.037 +03:00 [INF] Executing endpoint 'WebApi.Controllers.ProductsController.Create (WebApi)'
+2026-03-27 08:47:41.089 +03:00 [INF] Route matched with {action = "Create", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(Domain.DTOs.ProductDTOs.AddProductDto) on controller WebApi.Controllers.ProductsController (WebApi).
+2026-03-27 08:47:42.083 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-03-27 08:47:42.144 +03:00 [INF] Executed action WebApi.Controllers.ProductsController.Create (WebApi) in 1046.1037ms
+2026-03-27 08:47:42.147 +03:00 [INF] Executed endpoint 'WebApi.Controllers.ProductsController.Create (WebApi)'
+2026-03-27 08:47:42.152 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5120/api/products - 400 null application/problem+json; charset=utf-8 1142.46ms
+2026-03-27 08:49:25.013 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5120/api/suppliers - application/json 72
+2026-03-27 08:49:25.021 +03:00 [INF] Executing endpoint 'WebApi.Controllers.SupplierController.Create (WebApi)'
+2026-03-27 08:49:25.033 +03:00 [INF] Route matched with {action = "Create", controller = "Supplier"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(Domain.DTOs.SupplierDTOs.AddSupplierDto) on controller WebApi.Controllers.SupplierController (WebApi).
+2026-03-27 08:49:26.577 +03:00 [INF] Executed DbCommand (58ms) [Parameters=[@__ToLower_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Suppliers" AS s
+    WHERE lower(s."Name") = @__ToLower_0)
+2026-03-27 08:49:26.779 +03:00 [INF] Executed DbCommand (7ms) [Parameters=[@p0='?', @p1='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Suppliers" ("Name", "Phone")
+VALUES (@p0, @p1)
+RETURNING "Id";
+2026-03-27 08:49:26.819 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 08:49:26.827 +03:00 [INF] Executed action WebApi.Controllers.SupplierController.Create (WebApi) in 1785.8745ms
+2026-03-27 08:49:26.831 +03:00 [INF] Executed endpoint 'WebApi.Controllers.SupplierController.Create (WebApi)'
+2026-03-27 08:49:26.843 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5120/api/suppliers - 200 null application/json; charset=utf-8 1830.2129ms
+2026-03-27 08:49:43.281 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5120/api/products - application/json 112
+2026-03-27 08:49:43.285 +03:00 [INF] Executing endpoint 'WebApi.Controllers.ProductsController.Create (WebApi)'
+2026-03-27 08:49:43.288 +03:00 [INF] Route matched with {action = "Create", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(Domain.DTOs.ProductDTOs.AddProductDto) on controller WebApi.Controllers.ProductsController (WebApi).
+2026-03-27 08:49:43.358 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@__product_CategoryId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Categories" AS c
+    WHERE c."Id" = @__product_CategoryId_0)
+2026-03-27 08:49:43.372 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[@__product_SupplierId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Suppliers" AS s
+    WHERE s."Id" = @__product_SupplierId_0)
+2026-03-27 08:49:43.432 +03:00 [INF] Executed DbCommand (11ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?', @p2='?' (DbType = Decimal), @p3='?' (DbType = Int32), @p4='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Products" ("CategoryId", "Name", "Price", "QuantityInStock", "SupplierId")
+VALUES (@p0, @p1, @p2, @p3, @p4)
+RETURNING "Id";
+2026-03-27 08:49:43.439 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 08:49:43.442 +03:00 [INF] Executed action WebApi.Controllers.ProductsController.Create (WebApi) in 137.3877ms
+2026-03-27 08:49:43.446 +03:00 [INF] Executed endpoint 'WebApi.Controllers.ProductsController.Create (WebApi)'
+2026-03-27 08:49:43.448 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5120/api/products - 200 null application/json; charset=utf-8 166.9009ms
+2026-03-27 08:49:54.358 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/products - null null
+2026-03-27 08:49:54.364 +03:00 [INF] Executing endpoint 'WebApi.Controllers.ProductsController.GetAll (WebApi)'
+2026-03-27 08:49:54.369 +03:00 [INF] Route matched with {action = "GetAll", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller WebApi.Controllers.ProductsController (WebApi).
+2026-03-27 08:49:54.509 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."Name", p."Price", p."QuantityInStock", c."Name" AS "CategoryName"
+FROM "Products" AS p
+INNER JOIN "Categories" AS c ON p."CategoryId" = c."Id"
+2026-03-27 08:49:54.520 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Collections.Generic.List`1[[Domain.DTOs.ProductDTOs.GetProductDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 08:49:54.529 +03:00 [INF] Executed action WebApi.Controllers.ProductsController.GetAll (WebApi) in 155.0903ms
+2026-03-27 08:49:54.534 +03:00 [INF] Executed endpoint 'WebApi.Controllers.ProductsController.GetAll (WebApi)'
+2026-03-27 08:49:54.536 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/products - 200 null application/json; charset=utf-8 178.2889ms
+2026-03-27 08:50:40.346 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/products/1/details - null null
+2026-03-27 08:50:40.368 +03:00 [INF] Executing endpoint 'WebApi.Controllers.ProductsController.GetDetails (WebApi)'
+2026-03-27 08:50:40.382 +03:00 [INF] Route matched with {action = "GetDetails", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetDetails(Int32) on controller WebApi.Controllers.ProductsController (WebApi).
+2026-03-27 08:50:40.414 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."Name" AS "ProductName", s."Name" AS "SupplierName", s."Phone" AS "SupplierPhone"
+FROM "Products" AS p
+INNER JOIN "Suppliers" AS s ON p."SupplierId" = s."Id"
+WHERE p."Id" = @__id_0
+LIMIT 1
+2026-03-27 08:50:40.421 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[Domain.DTOs.ProductDTOs.ProductDetailDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-27 08:50:40.429 +03:00 [INF] Executed action WebApi.Controllers.ProductsController.GetDetails (WebApi) in 43.0721ms
+2026-03-27 08:50:40.433 +03:00 [INF] Executed endpoint 'WebApi.Controllers.ProductsController.GetDetails (WebApi)'
+2026-03-27 08:50:40.436 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/products/1/details - 200 null application/json; charset=utf-8 89.042ms
+2026-03-27 08:50:47.394 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/products/low-stock - null null
+2026-03-27 08:50:47.416 +03:00 [INF] Executing endpoint 'WebApi.Controllers.ProductsController.GetLowStock (WebApi)'
+2026-03-27 08:50:47.427 +03:00 [INF] Route matched with {action = "GetLowStock", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetLowStock() on controller WebApi.Controllers.ProductsController (WebApi).
+2026-03-27 08:50:47.448 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."Name", p."QuantityInStock"
+FROM "Products" AS p
+WHERE p."QuantityInStock" < 5
+2026-03-27 08:50:47.452 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Collections.Generic.List`1[[Domain.DTOs.ProductDTOs.ProductLowStockDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 08:50:47.458 +03:00 [INF] Executed action WebApi.Controllers.ProductsController.GetLowStock (WebApi) in 26.691ms
+2026-03-27 08:50:47.462 +03:00 [INF] Executed endpoint 'WebApi.Controllers.ProductsController.GetLowStock (WebApi)'
+2026-03-27 08:50:47.464 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/products/low-stock - 200 null application/json; charset=utf-8 69.7555ms
+2026-03-27 08:51:01.364 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/products/statistics - null null
+2026-03-27 08:51:01.371 +03:00 [INF] Executing endpoint 'WebApi.Controllers.ProductsController.GetStatistics (WebApi)'
+2026-03-27 08:51:01.376 +03:00 [INF] Route matched with {action = "GetStatistics", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetStatistics() on controller WebApi.Controllers.ProductsController (WebApi).
+2026-03-27 08:51:01.415 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Products" AS p
+2026-03-27 08:51:01.433 +03:00 [ERR] Error calculating statistics
+System.InvalidOperationException: The LINQ expression 'DbSet<Product>()
+    .Select(p => p.Price)
+    .DefaultIfEmpty(__p_0)' could not be translated. Either rewrite the query in a form that can be translated, or switch to client evaluation explicitly by inserting a call to 'AsEnumerable', 'AsAsyncEnumerable', 'ToList', or 'ToListAsync'. See https://go.microsoft.com/fwlink/?linkid=2101038 for more information.
+   at Microsoft.EntityFrameworkCore.Query.Internal.NavigationExpandingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.NavigationExpandingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.NavigationExpandingExpressionVisitor.Expand(Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryTranslationPreprocessor.Process(Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutorExpression[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutor[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Storage.Database.CompileQuery[TResult](Expression query, Boolean async)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.CompileQueryCore[TResult](IDatabase database, Expression query, IModel model, Boolean async)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.<>c__DisplayClass11_0`1.<ExecuteCore>b__0()
+   at Microsoft.EntityFrameworkCore.Query.Internal.CompiledQueryCache.GetOrAddQuery[TResult](Object cacheKey, Func`1 compiler)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteCore[TResult](Expression query, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteAsync[TResult](Expression query, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.EntityQueryProvider.ExecuteAsync[TResult](Expression expression, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ExecuteAsync[TSource,TResult](MethodInfo operatorMethodInfo, IQueryable`1 source, Expression expression, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ExecuteAsync[TSource,TResult](MethodInfo operatorMethodInfo, IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.AverageAsync(IQueryable`1 source, CancellationToken cancellationToken)
+   at Infrastructure.Service.ProductService.GetStatisticsAsync() in C:\Users\user\Desktop\exam6_dotnet\Infrastructure\Service\ProductService.cs:line 199
+2026-03-27 08:51:01.478 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Domain.Common.Response`1[[Domain.DTOs.ProductDTOs.ProductStatisticsDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-27 08:51:01.484 +03:00 [INF] Executed action WebApi.Controllers.ProductsController.GetStatistics (WebApi) in 102.6953ms
+2026-03-27 08:51:01.488 +03:00 [INF] Executed endpoint 'WebApi.Controllers.ProductsController.GetStatistics (WebApi)'
+2026-03-27 08:51:01.491 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/products/statistics - 400 null application/json; charset=utf-8 127.6338ms
+2026-03-27 14:42:17.823 +03:00 [INF] Now listening on: http://localhost:5120
+2026-03-27 14:42:17.914 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 14:42:17.917 +03:00 [INF] Hosting environment: Development
+2026-03-27 14:42:17.919 +03:00 [INF] Content root path: C:\Users\user\Desktop\exam6_dotnet\WebApi
+2026-03-27 14:42:21.967 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/ - null null
+2026-03-27 14:42:22.126 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-03-27 14:42:22.401 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/ - 404 0 null 442.5427ms
+2026-03-27 14:42:23.084 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5120/, Response status code: 404
+2026-03-27 14:42:33.344 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - null null
+2026-03-27 14:42:33.705 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 364.3131ms
+2026-03-27 14:44:17.426 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5120/api/sales - application/json 83
+2026-03-27 14:44:17.437 +03:00 [INF] Executing endpoint 'WebApi.Controllers.SalesController.Create (WebApi)'
+2026-03-27 14:44:17.503 +03:00 [INF] Route matched with {action = "Create", controller = "Sales"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(Domain.DTOs.SaleDTOs.AddSaleDto) on controller WebApi.Controllers.SalesController (WebApi).
+2026-03-27 14:44:21.063 +03:00 [INF] Executed DbCommand (129ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Name", p."Price", p."QuantityInStock", p."SupplierId"
+FROM "Products" AS p
+WHERE p."Id" = @__p_0
+LIMIT 1
+2026-03-27 14:44:21.648 +03:00 [INF] Executed DbCommand (31ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Products" SET "QuantityInStock" = @p0
+WHERE "Id" = @p1;
+INSERT INTO "Sales" ("ProductId", "QuantitySold", "SaleDate")
+VALUES (@p2, @p3, @p4)
+RETURNING "Id";
+2026-03-27 14:44:21.743 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 14:44:21.772 +03:00 [INF] Executed action WebApi.Controllers.SalesController.Create (WebApi) in 4254.2276ms
+2026-03-27 14:44:21.777 +03:00 [INF] Executed endpoint 'WebApi.Controllers.SalesController.Create (WebApi)'
+2026-03-27 14:44:21.813 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5120/api/sales - 200 null application/json; charset=utf-8 4387.7706ms
+2026-03-27 14:44:33.706 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/sales - null null
+2026-03-27 14:44:33.713 +03:00 [INF] Executing endpoint 'WebApi.Controllers.SalesController.GetAll (WebApi)'
+2026-03-27 14:44:33.730 +03:00 [INF] Route matched with {action = "GetAll", controller = "Sales"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller WebApi.Controllers.SalesController (WebApi).
+2026-03-27 14:44:33.947 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", p."Name" AS "ProductName", s."QuantitySold", s."SaleDate"
+FROM "Sales" AS s
+INNER JOIN "Products" AS p ON s."ProductId" = p."Id"
+2026-03-27 14:44:33.960 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Collections.Generic.List`1[[Domain.DTOs.SaleDTOs.GetSaleDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 14:44:33.990 +03:00 [INF] Executed action WebApi.Controllers.SalesController.GetAll (WebApi) in 254.6196ms
+2026-03-27 14:44:33.995 +03:00 [INF] Executed endpoint 'WebApi.Controllers.SalesController.GetAll (WebApi)'
+2026-03-27 14:44:33.998 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/sales - 200 null application/json; charset=utf-8 291.7013ms
+2026-03-27 14:45:13.286 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/sales/top-products - null null
+2026-03-27 14:45:13.293 +03:00 [INF] Executing endpoint 'WebApi.Controllers.SalesController.GetTopProducts (WebApi)'
+2026-03-27 14:45:13.309 +03:00 [INF] Route matched with {action = "GetTopProducts", controller = "Sales"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetTopProducts() on controller WebApi.Controllers.SalesController (WebApi).
+2026-03-27 14:45:13.650 +03:00 [INF] Executed DbCommand (4ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Name" AS "ProductName", COALESCE(sum(s."QuantitySold"), 0)::int AS "TotalSold"
+FROM "Sales" AS s
+INNER JOIN "Products" AS p ON s."ProductId" = p."Id"
+GROUP BY p."Name"
+ORDER BY COALESCE(sum(s."QuantitySold"), 0)::int DESC
+LIMIT @__p_0
+2026-03-27 14:45:13.663 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Collections.Generic.List`1[[Domain.DTOs.SaleDTOs.GetTopSaleDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 14:45:13.676 +03:00 [INF] Executed action WebApi.Controllers.SalesController.GetTopProducts (WebApi) in 355.739ms
+2026-03-27 14:45:13.682 +03:00 [INF] Executed endpoint 'WebApi.Controllers.SalesController.GetTopProducts (WebApi)'
+2026-03-27 14:45:13.703 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/sales/top-products - 200 null application/json; charset=utf-8 414.9654ms
+2026-03-27 14:45:20.029 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/sales/daily-revenue - null null
+2026-03-27 14:45:20.060 +03:00 [INF] Executing endpoint 'WebApi.Controllers.SalesController.GetDailyRevenue (WebApi)'
+2026-03-27 14:45:20.080 +03:00 [INF] Route matched with {action = "GetDailyRevenue", controller = "Sales"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetDailyRevenue() on controller WebApi.Controllers.SalesController (WebApi).
+2026-03-27 14:45:20.198 +03:00 [ERR] Error calculating daily revenue
+System.InvalidOperationException: The LINQ expression 'DbSet<Sale>()
+    .Where(s => s.SaleDate >= __lastWeek_0)
+    .GroupBy(s => s.SaleDate.Date)
+    .Select(g => new GetDailyRevenueDto{ 
+        Date = g.Key.ToString("yyyy-MM-dd"), 
+        Revenue = g
+            .AsQueryable()
+            .Join(
+                inner: DbSet<Product>(), 
+                outerKeySelector: e => EF.Property<int?>(e, "ProductId"), 
+                innerKeySelector: p => EF.Property<int?>(p, "Id"), 
+                resultSelector: (o, i) => new TransparentIdentifier<Sale, Product>(
+                    Outer = o, 
+                    Inner = i
+                ))
+            .Sum(e => (decimal)e.Outer.QuantitySold * e.Inner.Price) 
+    }
+    )
+    .OrderBy(e0 => e0.Date)' could not be translated. Additional information: Translation of method 'System.DateTime.ToString' failed. If this method can be mapped to your custom function, see https://go.microsoft.com/fwlink/?linkid=2132413 for more information. Either rewrite the query in a form that can be translated, or switch to client evaluation explicitly by inserting a call to 'AsEnumerable', 'AsAsyncEnumerable', 'ToList', or 'ToListAsync'. See https://go.microsoft.com/fwlink/?linkid=2101038 for more information.
+   at Microsoft.EntityFrameworkCore.Query.QueryableMethodTranslatingExpressionVisitor.Translate(Expression expression)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutorExpression[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutor[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Storage.Database.CompileQuery[TResult](Expression query, Boolean async)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.CompileQueryCore[TResult](IDatabase database, Expression query, IModel model, Boolean async)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.<>c__DisplayClass11_0`1.<ExecuteCore>b__0()
+   at Microsoft.EntityFrameworkCore.Query.Internal.CompiledQueryCache.GetOrAddQuery[TResult](Object cacheKey, Func`1 compiler)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteCore[TResult](Expression query, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteAsync[TResult](Expression query, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.EntityQueryProvider.ExecuteAsync[TResult](Expression expression, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.EntityQueryable`1.GetAsyncEnumerator(CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.ConfiguredCancelableAsyncEnumerable`1.GetAsyncEnumerator()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Infrastructure.Service.SaleService.GetDailyRevenueAsync() in C:\Users\user\Desktop\exam6_dotnet\Infrastructure\Service\SaleService.cs:line 202
+2026-03-27 14:45:20.262 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Domain.Common.Response`1[[System.Collections.Generic.List`1[[Domain.DTOs.SaleDTOs.GetDailyRevenueDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 14:45:20.276 +03:00 [INF] Executed action WebApi.Controllers.SalesController.GetDailyRevenue (WebApi) in 186.6547ms
+2026-03-27 14:45:20.279 +03:00 [INF] Executed endpoint 'WebApi.Controllers.SalesController.GetDailyRevenue (WebApi)'
+2026-03-27 14:45:20.281 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/sales/daily-revenue - 400 null application/json; charset=utf-8 252.3862ms
+2026-03-27 14:45:31.757 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/sales/dashboard-statistics - null null
+2026-03-27 14:45:31.762 +03:00 [INF] Executing endpoint 'WebApi.Controllers.SalesController.GetDashboardStats (WebApi)'
+2026-03-27 14:45:31.771 +03:00 [INF] Route matched with {action = "GetDashboardStats", controller = "Sales"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetDashboardStats() on controller WebApi.Controllers.SalesController (WebApi).
+2026-03-27 14:45:31.812 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Products" AS p
+2026-03-27 14:45:31.830 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Sales" AS s
+2026-03-27 14:45:31.871 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COALESCE(sum(s."QuantitySold"::numeric * p."Price"), 0.0)
+FROM "Sales" AS s
+INNER JOIN "Products" AS p ON s."ProductId" = p."Id"
+2026-03-27 14:45:31.883 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[Domain.DTOs.SaleDTOs.GetDashboardStatisticsDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-27 14:45:31.895 +03:00 [INF] Executed action WebApi.Controllers.SalesController.GetDashboardStats (WebApi) in 121.1214ms
+2026-03-27 14:45:31.902 +03:00 [INF] Executed endpoint 'WebApi.Controllers.SalesController.GetDashboardStats (WebApi)'
+2026-03-27 14:45:31.905 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/sales/dashboard-statistics - 200 null application/json; charset=utf-8 147.9824ms
+2026-03-27 14:45:51.177 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/sales/product-history/1 - null null
+2026-03-27 14:45:51.184 +03:00 [INF] Executing endpoint 'WebApi.Controllers.SalesController.GetProductHistory (WebApi)'
+2026-03-27 14:45:51.199 +03:00 [INF] Route matched with {action = "GetProductHistory", controller = "Sales"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetProductHistory(Int32) on controller WebApi.Controllers.SalesController (WebApi).
+2026-03-27 14:45:51.232 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[@__productId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."QuantitySold" AS "Quantity", s."SaleDate" AS "Date"
+FROM "Sales" AS s
+WHERE s."ProductId" = @__productId_0
+2026-03-27 14:45:51.240 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Collections.Generic.List`1[[Domain.DTOs.SaleDTOs.ProductSaleHistory, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 14:45:51.248 +03:00 [INF] Executed action WebApi.Controllers.SalesController.GetProductHistory (WebApi) in 43.6854ms
+2026-03-27 14:45:51.252 +03:00 [INF] Executed endpoint 'WebApi.Controllers.SalesController.GetProductHistory (WebApi)'
+2026-03-27 14:45:51.256 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/sales/product-history/1 - 200 null application/json; charset=utf-8 78.8075ms
+2026-03-27 14:46:05.109 +03:00 [INF] Application is shutting down...
+2026-03-27 15:09:36.445 +03:00 [INF] Now listening on: http://localhost:5120
+2026-03-27 15:09:36.510 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 15:09:36.512 +03:00 [INF] Hosting environment: Development
+2026-03-27 15:09:36.515 +03:00 [INF] Content root path: C:\Users\user\Desktop\exam6_dotnet\WebApi
+2026-03-27 15:09:40.423 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/index.html - null null
+2026-03-27 15:09:40.584 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/index.html - 200 null text/html;charset=utf-8 163.9735ms
+2026-03-27 15:09:40.737 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - null null
+2026-03-27 15:09:41.050 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 313.8382ms
+2026-03-27 15:11:13.262 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5120/api/stock-adjustments - application/json 105
+2026-03-27 15:11:13.275 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-03-27 15:11:13.281 +03:00 [INF] Executing endpoint 'WebApi.Controllers.StockAdjustmentsController.Create (WebApi)'
+2026-03-27 15:11:13.332 +03:00 [INF] Route matched with {action = "Create", controller = "StockAdjustments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(Domain.DTOs.AdjustmentDTOs.AddStockAdjustmentDto) on controller WebApi.Controllers.StockAdjustmentsController (WebApi).
+2026-03-27 15:11:16.366 +03:00 [INF] Executed DbCommand (112ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."CategoryId", p."Name", p."Price", p."QuantityInStock", p."SupplierId"
+FROM "Products" AS p
+WHERE p."Id" = @__p_0
+LIMIT 1
+2026-03-27 15:11:16.942 +03:00 [INF] Executed DbCommand (23ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = DateTime), @p4='?' (DbType = Int32), @p5='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Products" SET "QuantityInStock" = @p0
+WHERE "Id" = @p1;
+INSERT INTO "StockAdjustments" ("AdjustmentAmount", "AdjustmentDate", "ProductId", "Reason")
+VALUES (@p2, @p3, @p4, @p5)
+RETURNING "Id";
+2026-03-27 15:11:17.025 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 15:11:17.047 +03:00 [INF] Executed action WebApi.Controllers.StockAdjustmentsController.Create (WebApi) in 3700.603ms
+2026-03-27 15:11:17.053 +03:00 [INF] Executed endpoint 'WebApi.Controllers.StockAdjustmentsController.Create (WebApi)'
+2026-03-27 15:11:17.071 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5120/api/stock-adjustments - 200 null application/json; charset=utf-8 3809.2183ms
+2026-03-27 15:11:25.634 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/stock-adjustments - null null
+2026-03-27 15:11:25.641 +03:00 [INF] Executing endpoint 'WebApi.Controllers.StockAdjustmentsController.GetAll (WebApi)'
+2026-03-27 15:11:25.652 +03:00 [INF] Route matched with {action = "GetAll", controller = "StockAdjustments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller WebApi.Controllers.StockAdjustmentsController (WebApi).
+2026-03-27 15:11:25.830 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT s."Id", p."Name" AS "ProductName", s."AdjustmentAmount" AS "Amount", s."Reason", s."AdjustmentDate"
+FROM "StockAdjustments" AS s
+INNER JOIN "Products" AS p ON s."ProductId" = p."Id"
+2026-03-27 15:11:25.847 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Collections.Generic.List`1[[Domain.DTOs.AdjustmentDTOs.GetStockAdjustmentDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 15:11:25.874 +03:00 [INF] Executed action WebApi.Controllers.StockAdjustmentsController.GetAll (WebApi) in 214.1439ms
+2026-03-27 15:11:25.880 +03:00 [INF] Executed endpoint 'WebApi.Controllers.StockAdjustmentsController.GetAll (WebApi)'
+2026-03-27 15:11:25.884 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/stock-adjustments - 200 null application/json; charset=utf-8 250.166ms
+2026-03-27 15:11:38.000 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/stock-adjustments/history?productId=1 - null null
+2026-03-27 15:11:38.011 +03:00 [INF] Executing endpoint 'WebApi.Controllers.StockAdjustmentsController.GetHistory (WebApi)'
+2026-03-27 15:11:38.027 +03:00 [INF] Route matched with {action = "GetHistory", controller = "StockAdjustments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetHistory(Int32) on controller WebApi.Controllers.StockAdjustmentsController (WebApi).
+2026-03-27 15:11:38.231 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@__productId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT s."AdjustmentDate", s."AdjustmentAmount" AS "Amount", s."Reason"
+FROM "StockAdjustments" AS s
+WHERE s."ProductId" = @__productId_0
+ORDER BY s."AdjustmentDate" DESC
+2026-03-27 15:11:38.239 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Collections.Generic.List`1[[Domain.DTOs.AdjustmentDTOs.StockAdjustmentHistoryDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 15:11:38.248 +03:00 [INF] Executed action WebApi.Controllers.StockAdjustmentsController.GetHistory (WebApi) in 214.8424ms
+2026-03-27 15:11:38.252 +03:00 [INF] Executed endpoint 'WebApi.Controllers.StockAdjustmentsController.GetHistory (WebApi)'
+2026-03-27 15:11:38.256 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/stock-adjustments/history?productId=1 - 200 null application/json; charset=utf-8 256.4336ms
+2026-03-27 15:12:01.723 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/products/details/1 - null null
+2026-03-27 15:12:01.729 +03:00 [INF] Executing endpoint 'WebApi.Controllers.ProductsController.GetProductDetails (WebApi)'
+2026-03-27 15:12:01.778 +03:00 [INF] Route matched with {action = "GetProductDetails", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetProductDetails(Int32) on controller WebApi.Controllers.ProductsController (WebApi).
+2026-03-27 15:12:01.920 +03:00 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2026-03-27 15:12:02.031 +03:00 [INF] Executed DbCommand (22ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT s2."Id", s2."Name", s2."Price", s2."QuantityInStock", s2."Name0", s2."Name1", s2."Phone", s2."Id0", s2."Id1", s0."QuantitySold", s0."SaleDate", s0."Id", s1."AdjustmentAmount", s1."AdjustmentDate", s1."Reason", s1."Id"
+FROM (
+    SELECT p."Id", p."Name", p."Price", p."QuantityInStock", c."Name" AS "Name0", s."Name" AS "Name1", s."Phone", c."Id" AS "Id0", s."Id" AS "Id1"
+    FROM "Products" AS p
+    INNER JOIN "Categories" AS c ON p."CategoryId" = c."Id"
+    INNER JOIN "Suppliers" AS s ON p."SupplierId" = s."Id"
+    WHERE p."Id" = @__id_0
+    LIMIT 1
+) AS s2
+LEFT JOIN "Sales" AS s0 ON s2."Id" = s0."ProductId"
+LEFT JOIN "StockAdjustments" AS s1 ON s2."Id" = s1."ProductId"
+ORDER BY s2."Id", s2."Id0", s2."Id1", s0."SaleDate" DESC, s0."Id", s1."AdjustmentDate" DESC
+2026-03-27 15:12:02.076 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[Domain.DTOs.ProductDTOs.ProductDetailDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-27 15:12:02.123 +03:00 [INF] Executed action WebApi.Controllers.ProductsController.GetProductDetails (WebApi) in 339.1793ms
+2026-03-27 15:12:02.129 +03:00 [INF] Executed endpoint 'WebApi.Controllers.ProductsController.GetProductDetails (WebApi)'
+2026-03-27 15:12:02.137 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/products/details/1 - 200 null application/json; charset=utf-8 413.9909ms
+2026-03-27 15:12:18.169 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/products/statistics - null null
+2026-03-27 15:12:18.176 +03:00 [INF] Executing endpoint 'WebApi.Controllers.ProductsController.GetStatistics (WebApi)'
+2026-03-27 15:12:18.183 +03:00 [INF] Route matched with {action = "GetStatistics", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetStatistics() on controller WebApi.Controllers.ProductsController (WebApi).
+2026-03-27 15:12:18.258 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Products" AS p
+2026-03-27 15:12:18.285 +03:00 [ERR] Error calculating statistics
+System.InvalidOperationException: The LINQ expression 'DbSet<Product>()
+    .Select(p => p.Price)
+    .DefaultIfEmpty(__p_0)' could not be translated. Either rewrite the query in a form that can be translated, or switch to client evaluation explicitly by inserting a call to 'AsEnumerable', 'AsAsyncEnumerable', 'ToList', or 'ToListAsync'. See https://go.microsoft.com/fwlink/?linkid=2101038 for more information.
+   at Microsoft.EntityFrameworkCore.Query.Internal.NavigationExpandingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.NavigationExpandingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.NavigationExpandingExpressionVisitor.Expand(Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryTranslationPreprocessor.Process(Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutorExpression[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutor[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Storage.Database.CompileQuery[TResult](Expression query, Boolean async)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.CompileQueryCore[TResult](IDatabase database, Expression query, IModel model, Boolean async)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.<>c__DisplayClass11_0`1.<ExecuteCore>b__0()
+   at Microsoft.EntityFrameworkCore.Query.Internal.CompiledQueryCache.GetOrAddQuery[TResult](Object cacheKey, Func`1 compiler)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteCore[TResult](Expression query, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteAsync[TResult](Expression query, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.EntityQueryProvider.ExecuteAsync[TResult](Expression expression, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ExecuteAsync[TSource,TResult](MethodInfo operatorMethodInfo, IQueryable`1 source, Expression expression, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ExecuteAsync[TSource,TResult](MethodInfo operatorMethodInfo, IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.AverageAsync(IQueryable`1 source, CancellationToken cancellationToken)
+   at Infrastructure.Service.ProductService.GetStatisticsAsync() in C:\Users\user\Desktop\exam6_dotnet\Infrastructure\Service\ProductService.cs:line 201
+2026-03-27 15:12:18.348 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Domain.Common.Response`1[[Domain.DTOs.ProductDTOs.ProductStatisticsDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-27 15:12:18.359 +03:00 [INF] Executed action WebApi.Controllers.ProductsController.GetStatistics (WebApi) in 171.339ms
+2026-03-27 15:12:18.364 +03:00 [INF] Executed endpoint 'WebApi.Controllers.ProductsController.GetStatistics (WebApi)'
+2026-03-27 15:12:18.368 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/products/statistics - 400 null application/json; charset=utf-8 198.5124ms
+2026-03-27 15:14:19.020 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/products/low-stock - null null
+2026-03-27 15:14:19.027 +03:00 [INF] Executing endpoint 'WebApi.Controllers.ProductsController.GetLowStock (WebApi)'
+2026-03-27 15:14:19.036 +03:00 [INF] Route matched with {action = "GetLowStock", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetLowStock() on controller WebApi.Controllers.ProductsController (WebApi).
+2026-03-27 15:14:19.061 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."Name", p."QuantityInStock"
+FROM "Products" AS p
+WHERE p."QuantityInStock" < 5
+2026-03-27 15:14:19.068 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Collections.Generic.List`1[[Domain.DTOs.ProductDTOs.ProductLowStockDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 15:14:19.074 +03:00 [INF] Executed action WebApi.Controllers.ProductsController.GetLowStock (WebApi) in 33.7364ms
+2026-03-27 15:14:19.079 +03:00 [INF] Executed endpoint 'WebApi.Controllers.ProductsController.GetLowStock (WebApi)'
+2026-03-27 15:14:19.083 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/products/low-stock - 200 null application/json; charset=utf-8 62.1496ms
+2026-03-27 15:22:02.602 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5120/api/products - application/json 102
+2026-03-27 15:22:02.626 +03:00 [INF] Executing endpoint 'WebApi.Controllers.ProductsController.Create (WebApi)'
+2026-03-27 15:22:02.641 +03:00 [INF] Route matched with {action = "Create", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(Domain.DTOs.ProductDTOs.AddProductDto) on controller WebApi.Controllers.ProductsController (WebApi).
+2026-03-27 15:22:02.796 +03:00 [INF] Executed DbCommand (6ms) [Parameters=[@__product_CategoryId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Categories" AS c
+    WHERE c."Id" = @__product_CategoryId_0)
+2026-03-27 15:22:02.818 +03:00 [INF] Executed DbCommand (4ms) [Parameters=[@__product_SupplierId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Suppliers" AS s
+    WHERE s."Id" = @__product_SupplierId_0)
+2026-03-27 15:22:02.847 +03:00 [INF] Executed DbCommand (12ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?', @p2='?' (DbType = Decimal), @p3='?' (DbType = Int32), @p4='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Products" ("CategoryId", "Name", "Price", "QuantityInStock", "SupplierId")
+VALUES (@p0, @p1, @p2, @p3, @p4)
+RETURNING "Id";
+2026-03-27 15:22:02.861 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 15:22:02.865 +03:00 [INF] Executed action WebApi.Controllers.ProductsController.Create (WebApi) in 218.6512ms
+2026-03-27 15:22:02.870 +03:00 [INF] Executed endpoint 'WebApi.Controllers.ProductsController.Create (WebApi)'
+2026-03-27 15:22:02.874 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5120/api/products - 200 null application/json; charset=utf-8 271.4808ms
+2026-03-27 15:22:16.388 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/products/low-stock - null null
+2026-03-27 15:22:16.394 +03:00 [INF] Executing endpoint 'WebApi.Controllers.ProductsController.GetLowStock (WebApi)'
+2026-03-27 15:22:16.398 +03:00 [INF] Route matched with {action = "GetLowStock", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetLowStock() on controller WebApi.Controllers.ProductsController (WebApi).
+2026-03-27 15:22:16.420 +03:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT p."Id", p."Name", p."QuantityInStock"
+FROM "Products" AS p
+WHERE p."QuantityInStock" < 5
+2026-03-27 15:22:16.427 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Collections.Generic.List`1[[Domain.DTOs.ProductDTOs.ProductLowStockDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 15:22:16.432 +03:00 [INF] Executed action WebApi.Controllers.ProductsController.GetLowStock (WebApi) in 30.7508ms
+2026-03-27 15:22:16.436 +03:00 [INF] Executed endpoint 'WebApi.Controllers.ProductsController.GetLowStock (WebApi)'
+2026-03-27 15:22:16.439 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/products/low-stock - 200 null application/json; charset=utf-8 50.8871ms
+2026-03-27 15:22:34.767 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/products/statistics - null null
+2026-03-27 15:22:34.778 +03:00 [INF] Executing endpoint 'WebApi.Controllers.ProductsController.GetStatistics (WebApi)'
+2026-03-27 15:22:34.783 +03:00 [INF] Route matched with {action = "GetStatistics", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetStatistics() on controller WebApi.Controllers.ProductsController (WebApi).
+2026-03-27 15:22:34.797 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Products" AS p
+2026-03-27 15:22:34.809 +03:00 [ERR] Error calculating statistics
+System.InvalidOperationException: The LINQ expression 'DbSet<Product>()
+    .Select(p => p.Price)
+    .DefaultIfEmpty(__p_0)' could not be translated. Either rewrite the query in a form that can be translated, or switch to client evaluation explicitly by inserting a call to 'AsEnumerable', 'AsAsyncEnumerable', 'ToList', or 'ToListAsync'. See https://go.microsoft.com/fwlink/?linkid=2101038 for more information.
+   at Microsoft.EntityFrameworkCore.Query.Internal.NavigationExpandingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.NavigationExpandingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.NavigationExpandingExpressionVisitor.Expand(Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryTranslationPreprocessor.Process(Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutorExpression[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutor[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Storage.Database.CompileQuery[TResult](Expression query, Boolean async)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.CompileQueryCore[TResult](IDatabase database, Expression query, IModel model, Boolean async)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.<>c__DisplayClass11_0`1.<ExecuteCore>b__0()
+   at Microsoft.EntityFrameworkCore.Query.Internal.CompiledQueryCache.GetOrAddQuery[TResult](Object cacheKey, Func`1 compiler)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteCore[TResult](Expression query, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteAsync[TResult](Expression query, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.EntityQueryProvider.ExecuteAsync[TResult](Expression expression, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ExecuteAsync[TSource,TResult](MethodInfo operatorMethodInfo, IQueryable`1 source, Expression expression, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ExecuteAsync[TSource,TResult](MethodInfo operatorMethodInfo, IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.AverageAsync(IQueryable`1 source, CancellationToken cancellationToken)
+   at Infrastructure.Service.ProductService.GetStatisticsAsync() in C:\Users\user\Desktop\exam6_dotnet\Infrastructure\Service\ProductService.cs:line 201
+2026-03-27 15:22:34.824 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Domain.Common.Response`1[[Domain.DTOs.ProductDTOs.ProductStatisticsDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-27 15:22:34.829 +03:00 [INF] Executed action WebApi.Controllers.ProductsController.GetStatistics (WebApi) in 36.4594ms
+2026-03-27 15:22:34.833 +03:00 [INF] Executed endpoint 'WebApi.Controllers.ProductsController.GetStatistics (WebApi)'
+2026-03-27 15:22:34.836 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/products/statistics - 400 null application/json; charset=utf-8 69.473ms
+2026-03-27 15:25:05.206 +03:00 [INF] Application is shutting down...
+2026-03-27 15:25:20.280 +03:00 [INF] Now listening on: http://localhost:5120
+2026-03-27 15:25:20.344 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 15:25:20.347 +03:00 [INF] Hosting environment: Development
+2026-03-27 15:25:20.348 +03:00 [INF] Content root path: C:\Users\user\Desktop\exam6_dotnet\WebApi
+2026-03-27 15:25:32.926 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/index.html - null null
+2026-03-27 15:25:33.094 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/index.html - 200 null text/html;charset=utf-8 169.6648ms
+2026-03-27 15:25:33.275 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - null null
+2026-03-27 15:25:33.538 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 263.3124ms
+2026-03-27 15:25:39.239 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/products/statistics - null null
+2026-03-27 15:25:39.274 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-03-27 15:25:39.283 +03:00 [INF] Executing endpoint 'WebApi.Controllers.ProductsController.GetStatistics (WebApi)'
+2026-03-27 15:25:39.317 +03:00 [INF] Route matched with {action = "GetStatistics", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetStatistics() on controller WebApi.Controllers.ProductsController (WebApi).
+2026-03-27 15:25:41.908 +03:00 [INF] Executed DbCommand (51ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Products" AS p
+2026-03-27 15:25:42.098 +03:00 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT avg(p."Price")
+FROM "Products" AS p
+2026-03-27 15:25:42.213 +03:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COALESCE(sum(s."QuantitySold"), 0)::int
+FROM "Sales" AS s
+2026-03-27 15:25:42.252 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[Domain.DTOs.ProductDTOs.ProductStatisticsDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-03-27 15:25:42.328 +03:00 [INF] Executed action WebApi.Controllers.ProductsController.GetStatistics (WebApi) in 2994.1581ms
+2026-03-27 15:25:42.335 +03:00 [INF] Executed endpoint 'WebApi.Controllers.ProductsController.GetStatistics (WebApi)'
+2026-03-27 15:25:42.376 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/products/statistics - 200 null application/json; charset=utf-8 3137.0413ms
+2026-03-27 15:33:05.931 +03:00 [INF] Application is shutting down...
+2026-03-27 15:33:16.386 +03:00 [INF] Now listening on: http://localhost:5120
+2026-03-27 15:33:16.457 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 15:33:16.459 +03:00 [INF] Hosting environment: Development
+2026-03-27 15:33:16.462 +03:00 [INF] Content root path: C:\Users\user\Desktop\exam6_dotnet\WebApi
+2026-03-27 15:33:22.938 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/ - null null
+2026-03-27 15:33:23.060 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-03-27 15:33:23.072 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/ - 404 0 null 138.8712ms
+2026-03-27 15:33:23.223 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5120/, Response status code: 404
+2026-03-27 15:33:26.133 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - null null
+2026-03-27 15:33:26.330 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 188.9951ms
+2026-03-27 15:35:40.814 +03:00 [INF] Application is shutting down...
+2026-03-27 15:35:48.261 +03:00 [INF] Now listening on: http://localhost:5120
+2026-03-27 15:35:48.321 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 15:35:48.323 +03:00 [INF] Hosting environment: Development
+2026-03-27 15:35:48.325 +03:00 [INF] Content root path: C:\Users\user\Desktop\exam6_dotnet\WebApi
+2026-03-27 15:35:51.927 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/index.html - null null
+2026-03-27 15:35:52.099 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/index.html - 200 null text/html;charset=utf-8 175.22ms
+2026-03-27 15:35:52.310 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - null null
+2026-03-27 15:35:52.598 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 289.3551ms
+2026-03-27 15:36:07.503 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/products?PageNumber=1&PageSize=5 - null null
+2026-03-27 15:36:07.535 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-03-27 15:36:07.544 +03:00 [INF] Executing endpoint 'WebApi.Controllers.ProductsController.GetAll (WebApi)'
+2026-03-27 15:36:07.592 +03:00 [INF] Route matched with {action = "GetAll", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(Domain.DTOs.PaginationFilter) on controller WebApi.Controllers.ProductsController (WebApi).
+2026-03-27 15:36:11.326 +03:00 [INF] Executed DbCommand (142ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT p0."Id", p0."Name", p0."Price", p0."QuantityInStock", c."Name" AS "CategoryName"
+FROM (
+    SELECT p."Id", p."CategoryId", p."Name", p."Price", p."QuantityInStock"
+    FROM "Products" AS p
+    ORDER BY p."Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS p0
+INNER JOIN "Categories" AS c ON p0."CategoryId" = c."Id"
+ORDER BY p0."Id"
+2026-03-27 15:36:11.438 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Collections.Generic.List`1[[Domain.DTOs.ProductDTOs.GetProductDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 15:36:11.512 +03:00 [INF] Executed action WebApi.Controllers.ProductsController.GetAll (WebApi) in 3900.107ms
+2026-03-27 15:36:11.519 +03:00 [INF] Executed endpoint 'WebApi.Controllers.ProductsController.GetAll (WebApi)'
+2026-03-27 15:36:11.555 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/products?PageNumber=1&PageSize=5 - 200 null application/json; charset=utf-8 4051.4927ms
+2026-03-27 15:44:35.174 +03:00 [INF] Application is shutting down...
+2026-03-27 15:44:43.361 +03:00 [INF] Now listening on: http://localhost:5120
+2026-03-27 15:44:43.419 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 15:44:43.422 +03:00 [INF] Hosting environment: Development
+2026-03-27 15:44:43.423 +03:00 [INF] Content root path: C:\Users\user\Desktop\exam6_dotnet\WebApi
+2026-03-27 15:44:47.234 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/index.html - null null
+2026-03-27 15:44:47.402 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/index.html - 200 null text/html;charset=utf-8 170.7995ms
+2026-03-27 15:44:47.564 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - null null
+2026-03-27 15:44:47.818 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 255.502ms
+2026-03-27 15:45:13.579 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5120/api/products?PageNumber=1&PageSize=5 - null null
+2026-03-27 15:45:13.597 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-03-27 15:45:13.606 +03:00 [INF] Executing endpoint 'WebApi.Controllers.ProductsController.GetAll (WebApi)'
+2026-03-27 15:45:13.654 +03:00 [INF] Route matched with {action = "GetAll", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(Domain.DTOs.ProductFilter) on controller WebApi.Controllers.ProductsController (WebApi).
+2026-03-27 15:45:17.860 +03:00 [INF] Executed DbCommand (140ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT p0."Id", p0."Name", p0."Price", p0."QuantityInStock", c."Name" AS "CategoryName"
+FROM (
+    SELECT p."Id", p."CategoryId", p."Name", p."Price", p."QuantityInStock"
+    FROM "Products" AS p
+    ORDER BY p."Id"
+    LIMIT @__p_1 OFFSET @__p_0
+) AS p0
+INNER JOIN "Categories" AS c ON p0."CategoryId" = c."Id"
+ORDER BY p0."Id"
+2026-03-27 15:45:17.970 +03:00 [INF] Executing OkObjectResult, writing value of type 'Domain.Common.Response`1[[System.Collections.Generic.List`1[[Domain.DTOs.ProductDTOs.GetProductDto, Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-27 15:45:18.035 +03:00 [INF] Executed action WebApi.Controllers.ProductsController.GetAll (WebApi) in 4366.5507ms
+2026-03-27 15:45:18.041 +03:00 [INF] Executed endpoint 'WebApi.Controllers.ProductsController.GetAll (WebApi)'
+2026-03-27 15:45:18.062 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5120/api/products?PageNumber=1&PageSize=5 - 200 null application/json; charset=utf-8 4482.979ms
+2026-03-27 15:56:01.786 +03:00 [INF] Application is shutting down...
